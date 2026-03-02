@@ -23,7 +23,7 @@ export function Header() {
 
   return (
     <header
-      className="border-b backdrop-blur-xl sticky top-0 z-40 transition-colors duration-300"
+      className="border-b backdrop-blur-xl transition-colors duration-300"
       style={{
         backgroundColor: "var(--header-bg)",
         borderColor: "var(--border-subtle)",
