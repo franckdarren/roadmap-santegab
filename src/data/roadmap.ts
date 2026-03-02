@@ -38,13 +38,41 @@ export interface Week {
 }
 
 export const TASK_TYPE_CONFIG: Record<TaskType, { label: string; color: string; bg: string }> = {
-  backend:  { label: "Backend",        color: "#60A5FA", bg: "bg-blue-950/60 border-blue-700/50 text-blue-300" },
-  frontend: { label: "Frontend",       color: "#34D399", bg: "bg-emerald-950/60 border-emerald-700/50 text-emerald-300" },
-  database: { label: "Base de données",color: "#A78BFA", bg: "bg-violet-950/60 border-violet-700/50 text-violet-300" },
-  test:     { label: "Tests",          color: "#F87171", bg: "bg-red-950/60 border-red-700/50 text-red-300" },
-  devops:   { label: "DevOps",         color: "#FCD34D", bg: "bg-amber-950/60 border-amber-700/50 text-amber-300" },
-  security: { label: "Sécurité",       color: "#F472B6", bg: "bg-pink-950/60 border-pink-700/50 text-pink-300" },
-  docs:     { label: "Docs",           color: "#94A3B8", bg: "bg-slate-800/60 border-slate-600/50 text-slate-400" },
+  backend: {
+    label: "Backend",
+    color: "#60A5FA",
+    bg: "bg-[#0A101F] border-blue-500/30 text-blue-100 shadow-[inset_0_1px_1px_rgba(59,130,246,0.1)]"
+  },
+  frontend: {
+    label: "Frontend",
+    color: "#34D399",
+    bg: "bg-[#061210] border-emerald-500/30 text-emerald-100 shadow-[inset_0_1px_1px_rgba(16,185,129,0.1)]"
+  },
+  database: {
+    label: "Base de données",
+    color: "#A78BFA",
+    bg: "bg-[#0F0A1F] border-violet-500/30 text-violet-100 shadow-[inset_0_1px_1px_rgba(139,92,246,0.1)]"
+  },
+  test: {
+    label: "Tests",
+    color: "#F87171",
+    bg: "bg-[#1A0B0B] border-red-500/30 text-red-100 shadow-[inset_0_1px_1px_rgba(239,68,68,0.1)]"
+  },
+  devops: {
+    label: "DevOps",
+    color: "#FBBF24",
+    bg: "bg-[#1A1404] border-amber-500/30 text-amber-100 shadow-[inset_0_1px_1px_rgba(245,158,11,0.1)]"
+  },
+  security: {
+    label: "Sécurité",
+    color: "#F472B6",
+    bg: "bg-[#1A0B14] border-pink-500/30 text-pink-100 shadow-[inset_0_1px_1px_rgba(236,72,153,0.1)]"
+  },
+  docs: {
+    label: "Docs",
+    color: "#94A3B8",
+    bg: "bg-[#0F172A] border-slate-700/50 text-slate-200 shadow-[inset_0_1px_1px_rgba(148,163,184,0.1)]"
+  },
 };
 
 export const WEEKS: Week[] = [

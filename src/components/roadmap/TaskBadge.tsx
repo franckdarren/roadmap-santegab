@@ -44,19 +44,19 @@ export function TaskBadge({ task }: TaskBadgeProps) {
       </div>
 
       {/* Temps estimé */}
-      <div className="flex items-center gap-1 shrink-0">
-        <Clock size={10} style={{ color: "var(--text-muted)" }} />
-        <span
-          className="text-[10px] font-mono px-1.5 py-0.5 rounded border"
-          style={{
-            color: "var(--text-muted)",
-            borderColor: "var(--border-default)",
-            backgroundColor: "var(--bg-overlay)",
-          }}
-        >
-          {task.time}
-        </span>
-      </div>
+      {/*<div className="flex items-center gap-1 shrink-0">*/}
+      {/*  <Clock size={10} style={{ color: "var(--text-muted)" }} />*/}
+      {/*  <span*/}
+      {/*    className="text-[10px] font-mono px-1.5 py-0.5 rounded border"*/}
+      {/*    style={{*/}
+      {/*      color: "var(--text-muted)",*/}
+      {/*      borderColor: "var(--border-default)",*/}
+      {/*      backgroundColor: "var(--bg-overlay)",*/}
+      {/*    }}*/}
+      {/*  >*/}
+      {/*    {task.time}*/}
+      {/*  </span>*/}
+      {/*</div>*/}
     </div>
   );
 }

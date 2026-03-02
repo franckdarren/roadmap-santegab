@@ -57,7 +57,7 @@
     --text-primary:   #0F172A;
     --text-secondary: rgba(15,23,42,0.65);
     --text-muted:     rgba(15,23,42,0.80);
-    --text-faint:     rgba(15,23,42,0.20);
+    --text-faint:     rgba(15,23,42,0.80);
     --border-subtle:  rgba(0,0,0,0.06);
     --border-default: rgba(0,0,0,0.12);
     --border-strong:  rgba(0,0,0,0.22);

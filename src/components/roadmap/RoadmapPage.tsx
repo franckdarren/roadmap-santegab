@@ -71,7 +71,7 @@ export function RoadmapPage() {
         >
           <p
             className="text-[11px] font-mono transition-colors duration-300"
-            style={{ color: "var(--text-faint)" }}
+            style={{ color: "var(--text-foreground)" }}
           >
             SANTÉGAB · Laravel 11 · Next.js TypeScript · PostgreSQL/Supabase
           </p>
