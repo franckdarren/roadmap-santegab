@@ -1,0 +1,125 @@
+/* ============================================================
+   globals.css — Styles globaux SANTÉGAB avec dark/light mode
+   
+   Architecture :
+   - Variables CSS pour chaque couleur sémantique
+   - :root.dark  → thème sombre (défaut)
+   - :root.light → thème clair
+   ============================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── THÈME SOMBRE (défaut) ─────────────────────────────── */
+@layer base {
+  :root,
+  :root.dark {
+    --bg-page:       #060A10;
+    --bg-surface:    #0D1117;
+    --bg-raised:     #111827;
+    --bg-overlay:    rgba(255,255,255,0.02);
+    --text-primary:   #F1F5F9;
+    --text-secondary: rgba(241,245,249,0.60);
+    --text-muted:     rgba(241,245,249,0.70);
+    --text-faint:     rgba(241,245,249,0.15);
+    --border-subtle:  rgba(255,255,255,0.05);
+    --border-default: rgba(255,255,255,0.10);
+    --border-strong:  rgba(255,255,255,0.20);
+    --header-bg:     rgba(6,10,16,0.85);
+    --scrollbar-track: #0D1117;
+    --scrollbar-thumb: #1e2633;
+    --scrollbar-hover: #2d3748;
+    --grid-color: #ffffff;
+    --background: 222 47% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 6%;
+    --card-foreground: 210 40% 98%;
+    --border: 217 33% 10%;
+    --input: 217 33% 10%;
+    --ring: 212 100% 55%;
+    --radius: 0.75rem;
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 55%;
+    --accent: 217 33% 12%;
+    --accent-foreground: 210 40% 98%;
+    color-scheme: dark;
+  }
+}
+
+/* ── THÈME CLAIR ───────────────────────────────────────── */
+@layer base {
+  :root.light {
+    --bg-page:       #F8FAFC;
+    --bg-surface:    #FFFFFF;
+    --bg-raised:     #F1F5F9;
+    --bg-overlay:    rgba(0,0,0,0.02);
+    --text-primary:   #0F172A;
+    --text-secondary: rgba(15,23,42,0.65);
+    --text-muted:     rgba(15,23,42,0.80);
+    --text-faint:     rgba(15,23,42,0.20);
+    --border-subtle:  rgba(0,0,0,0.06);
+    --border-default: rgba(0,0,0,0.12);
+    --border-strong:  rgba(0,0,0,0.22);
+    --header-bg:     rgba(248,250,252,0.90);
+    --scrollbar-track: #F1F5F9;
+    --scrollbar-thumb: #CBD5E1;
+    --scrollbar-hover: #94A3B8;
+    --grid-color: #000000;
+    --background: 210 40% 98%;
+    --foreground: 222 47% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 10%;
+    --border: 214 32% 88%;
+    --input: 214 32% 88%;
+    --ring: 212 100% 47%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 20% 45%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 10%;
+    color-scheme: light;
+  }
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+@layer base {
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-hover); }
+}
+
+/* ── Animations ─────────────────────────────────────────── */
+@layer utilities {
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateX(-8px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.6; }
+    50%       { opacity: 1; }
+  }
+
+  .animate-fade-in    { animation: fade-in 0.35s ease both; }
+  .animate-slide-in   { animation: slide-in 0.3s ease both; }
+  .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+}
